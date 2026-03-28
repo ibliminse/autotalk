@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "autotalk"
+version = "0.1.0"
+description = "Hands-free voice interface for Claude Code and any terminal"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "ibliminse" }]
+keywords = ["voice", "speech-to-text", "claude-code", "whisper", "terminal", "hands-free"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: MacOS X",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Software Development",
+]
+dependencies = [
+    "sounddevice>=0.4.6",
+    "webrtcvad-wheels>=2.0.11",
+    "faster-whisper>=1.0.0",
+    "numpy>=1.24",
+]
+
+[project.urls]
+Homepage = "https://github.com/ibliminse/autotalk"
+Issues = "https://github.com/ibliminse/autotalk/issues"
+
+[project.scripts]
+autotalk = "autotalk:main"
